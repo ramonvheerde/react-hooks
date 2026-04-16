@@ -1,0 +1,9 @@
+import { createFileRoute } from '@tanstack/react-router'
+
+export const Route = createFileRoute('/hooks/_useImperativeHandle')({
+  component: () => (
+    <div>
+      <h1>useImperativeHandle</h1>
+    </div>
+  ),
+})
